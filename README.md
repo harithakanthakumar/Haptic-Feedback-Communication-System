@@ -21,8 +21,8 @@ Haptic-Feedback-Communication-System/
 │   ├── bidirectional_morse_tts_v2.py  # Bidirectional Morse script with re-initialized Windows TTS & newline terminator
 │   └── morse_to_speech.py             # Morse-to-speech receiver & decoder script
 ├── docs/
-│   ├── PPT-51_54_56.pdf               # Project presentation slides
-│   └── REPORT-51_54_56.pdf            # Full project report (23ELC202 Sensors, Circuits and Actuators)
+│   ├── PPT.pdf               # Project presentation slides
+│   └── REPORT.pdf            # Full project report (23ELC202 Sensors, Circuits and Actuators)
 ├── requirements.txt                   # Python package dependencies
 ├── LICENSE                            # MIT License
 ├── .gitignore                         # Git ignore rules for Python and IDE files
@@ -59,12 +59,6 @@ or
 python src/morse_to_speech.py
 ```
 
----
-
-## Team & Supervision
-
-* **Team Members:** Haritha S K (`CB.EN.U4ELC24151`), Shreya S (`CB.EN.U4ELC24154`), Bhirugu Dev V R (`CB.EN.U4ELC24156`)
-* **Course & Supervisor:** 23ELC202 Sensors, Circuits and Actuators, Amrita School of Engineering, Coimbatore — supervised by Dr. R. Resmi (Assistant Professor, Sr. Gr.)
 
 ---
 
