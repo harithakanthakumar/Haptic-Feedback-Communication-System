@@ -22,7 +22,6 @@ Haptic-Feedback-Communication-System/
 │   └── morse_to_speech.py             # Morse-to-speech receiver & decoder script
 ├── docs/
 │   ├── PPT.pdf               # Project presentation slides
-│   └── REPORT.pdf            # Full project report (23ELC202 Sensors, Circuits and Actuators)
 ├── requirements.txt                   # Python package dependencies
 ├── LICENSE                            # MIT License
 ├── .gitignore                         # Git ignore rules for Python and IDE files
